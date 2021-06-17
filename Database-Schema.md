@@ -1,5 +1,3 @@
-# Database Schema
-
 ## Users
 
 | Column name   |   data type   |    details        |
