@@ -61,5 +61,9 @@
 
 ## Bonus
 
-# Search
+### Search
 * As a logged in user, I want to be able to search using a search bar to find any particular planet
+
+### Friends
+* As a logged in user, I want to be able to friend people and accept friend requests
+  * I want my friends to be able to see my portfolio and vice versa
