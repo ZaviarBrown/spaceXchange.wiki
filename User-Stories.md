@@ -35,3 +35,13 @@
     * I can log out of my account and be redirected to the splash page.
       * So that I can easily log out to keep my information secure.
 
+## User Info
+
+### Dashboard/Home
+* As a user that has just logged in, I want to be redirected to my dashboard.
+  * I want to be able to see my overall account value and the real-time fluctuation of my assets
+  * I want to be able to see change in my portfolio across different timelines for my assets
+    * By clicking on clearly visible time-interval buttons
+  * I want to be able to hover over points in the timeline to see exact values at that specified point
+  * I want to be able to see a short list of other planet's currency prices
+    * And be able to interact with this list ********************
