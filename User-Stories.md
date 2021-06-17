@@ -58,3 +58,8 @@
   * I want to be able to purchase the planet's currency via a purchase-form located on the page
   * If I own this planet's currency, I want to be able to sell via clicking a sell button
     * The sell button should create a modal displaying a sell-form.
+
+## Bonus
+
+# Search
+* As a logged in user, I want to be able to search using a search bar to find any particular planet
