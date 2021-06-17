@@ -1,6 +1,6 @@
 # User Stories
 
-## Users
+## User Authentication 
 
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -35,13 +35,26 @@
     * I can log out of my account and be redirected to the splash page.
       * So that I can easily log out to keep my information secure.
 
-## User Info
+## User Assets
 
 ### Dashboard/Home
 * As a user that has just logged in, I want to be redirected to my dashboard.
   * I want to be able to see my overall account value and the real-time fluctuation of my assets
   * I want to be able to see change in my portfolio across different timelines for my assets
-    * By clicking on clearly visible time-interval buttons
+    * By clicking on time-interval buttons below the chart
   * I want to be able to hover over points in the timeline to see exact values at that specified point
-  * I want to be able to see a short list of other planet's currency prices
-    * And be able to interact with this list ********************
+  * I want to be able to see a list of all assets I own and how they are performing
+  * I want to be able to see a short list of other planet's currency prices if I own no assets
+    * And be able to click on each item in the list to be redirected to that items page
+
+## Asset Info
+
+### Individual Planet Page
+* As a logged in user, I want to see the planet currency's chart, an about description, photos, and a buy option.
+  * I want to be able to see the planet's currency value chart and the real-time fluctuations 
+  * I want to be able to see change in the planet's value across different timelines
+    * By clicking on time-interval buttons below the chart
+  * I want to be able to see a description of the planet and some pictures of the planet
+  * I want to be able to purchase the planet's currency via a purchase-form located on the page
+  * If I own this planet's currency, I want to be able to sell via clicking a sell button
+    * The sell button should create a modal displaying a sell-form.
