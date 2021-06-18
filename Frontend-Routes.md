@@ -21,15 +21,17 @@ This web app contains user-facing routes that a user can access and interact wit
 ## ```/dashboard```
 * This page will display a user's portfolio value, shares owned per asset, all broken down over a selected timeline.
 
-  * ```GET /```
+  * ```GET /dashboard ```
 
-## /asset
-* This page will show the form to submit a new question. 
+## /planets/
+* This page will display a table of all planets with their current prices.
 
-* ``` POST /submitQuestion ```
+* ``` GET /planets ```
 
-## /questions/:id/
 
-* This page will display all current answers for a particular question and their current voting status. 
+## /planets/:id
+* This page will display a page with the planet's current price, historical price, description, and details.  From this page, a logged in user will also be able to buy/sell shares of this planet's currency.
 
-* ``` GET /questions/:id ```
+* ``` GET /planets/:id ```
+* ``` POST api/transactions ```
+* ``` PATCH api/assets ``` 
