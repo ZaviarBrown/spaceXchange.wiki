@@ -12,11 +12,16 @@ This web app contains user-facing routes that a user can access and interact wit
 * Get /signup
 * POST /register
 
-
-## /dashboard
-* This page will display five most recent questions, as well as a navigation bar with login/signup or logout buttons. Each question has an update and delete button if it belongs to the currently logged in user, and each question shows the highest voted answer underneath. Logged in users can upvote the questions and answers on this page. Users can click the comments button under each question to show or hide comments. There is a search function at the top. And, a new question button. 
+## '''/home'''
+* This page will show a login/signup and give a brief image/text driven explanation of what our website is
 
   * GET /
+
+
+## ```/dashboard```
+* This page will display a user's portfolio value, shares owned per asset, all broken down over a selected timeline.
+
+  * GET / 
   * POST /questions/:id/tags
   * POST /questions/:id/upvotes
   * DELETE /questions/:id/tags
