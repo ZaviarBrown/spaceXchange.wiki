@@ -4,7 +4,7 @@ This web app contains user-facing routes that a user can access and interact wit
 ## ```/```
 * This page will show a login/signup and give a brief image/text driven explanation of what our website is
 
- * GET /
+ * GET ```/```
 
 ## ```/login```
 * This page displays a log in form.
@@ -15,7 +15,7 @@ This web app contains user-facing routes that a user can access and interact wit
 ## ```/signup```
 * An individual may create a new account. This page will display a signup form.
 
-* Get /signup
+* GET /signup
 * POST /signup
 
 ## ```/dashboard```
