@@ -10,6 +10,8 @@ This web app uses the following API routes to dynamically update the page to cre
 * User can see individual asset with all of its details/description
   * `GET api/planets/:id`
 
+## Assets
+
 * User can make initial purchase
   * `POST api/assets`
 
@@ -18,6 +20,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * User can sell all of their shares
   * `DELETE api/assets/:id`
+
+## Transactions
 
 * User can view their previous transactions and create new ones
   * `GET api/transactions/`
