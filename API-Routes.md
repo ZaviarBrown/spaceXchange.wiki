@@ -4,12 +4,21 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Planet
 
-* A logged in user may buy/sell a currently selected asset
-
+* A logged in user may view all listings of planets and buy/sell a currently selected asset
   * `GET api/planets`
+
+* User can see individual asset with all of its details/description
   * `GET api/planets/:id`
+
+* User can make initial purchase
   * `POST api/assets`
-  * `PUT api/assets`
-  * `POST` api/transactions
-  * `PUT api/users/:id`
-  * `DELETE` 
+
+* User can buy more shares or sell less than their max shares
+  * `PATCH api/assets/:id`
+
+* User can sell all of their shares
+  * `DELETE api/assets/:id`
+
+* User can view their previous transactions and create new ones
+  * `GET api/transactions/`
+  * `POST api/transactions`
