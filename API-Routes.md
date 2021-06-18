@@ -24,5 +24,6 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Transactions
 
 * User can view their previous transactions and create new ones
+
   * `GET api/transactions/`
   * `POST api/transactions`
