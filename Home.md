@@ -1,6 +1,6 @@
 # Welcome to the spaceXchange wiki!
 
-## [MVP List](https://google.com)
+## [MVP List](https://github.com/ZaviarBrown/spaceXchange/wiki/MVP-List)
 
 List of features needed for the minimum viable product, MVP
 
