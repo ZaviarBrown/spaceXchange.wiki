@@ -12,7 +12,7 @@ This web app contains user-facing routes that a user can access and interact wit
 * Get /signup
 * POST /register
 
-## '''/home'''
+## ```/home``
 * This page will show a login/signup and give a brief image/text driven explanation of what our website is
 
   * GET /
