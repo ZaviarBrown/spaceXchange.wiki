@@ -23,13 +23,13 @@ This web app contains user-facing routes that a user can access and interact wit
 
   * ```GET /dashboard ```
 
-## /planets/
+## ```/planets/```
 * This page will display a table of all planets with their current prices.
 
 * ``` GET /planets ```
 
 
-## /planets/:id
+## ```/planets/:id```
 * This page will display a page with the planet's current price, historical price, description, and details.  From this page, a logged in user will also be able to buy/sell shares of this planet's currency.
 
 * ``` GET /planets/:id ```
