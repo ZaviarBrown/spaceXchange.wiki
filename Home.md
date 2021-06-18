@@ -21,4 +21,4 @@ accessing the database from the backend
 
 Routes that return an HTML page that the user can interact with
 
-## Check out the original site at [Robinhood](robinhood.com)!!!
+## Check out the original site at [Robinhood](https://robinhood.com)!!!
