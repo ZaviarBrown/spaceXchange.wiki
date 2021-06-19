@@ -34,4 +34,4 @@ This web app contains user-facing routes that a user can access and interact wit
 
 * ``` GET /planets/:id ```
 * ``` POST api/transactions ```
-* ``` PATCH api/assets ``` 
+* ``` PATCH api/assets/:id ``` 
