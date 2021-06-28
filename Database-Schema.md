@@ -5,19 +5,22 @@
 |       id      | int           | PK, not null      |
 | username      | string        | not null          |
 |hashedPassword | string        | not null          |
-|    fullName   | string        | not null          |
 | email         | string        | not null, unique  |
-| cashBalance   | decimal       | not null          |
+| cashBalance   | numeric       |                   |
 
 ## Planets
 
 | Column name   |   data type   |    details        |
 |:-------------:|:-------------:|:-----------------:|
 |       id      | int           | PK, not null      |
-| planetName    | string        | not null          |
-| currencyPrice | decimal       | not null          |
-| description   | string        | not null          |
+|      name     | string        | not null          |
+|     price     | numeric       | not null          |
+| description   | text          | not null          |
 | laborForce    | int           | not null          |
+|    ticker     | string        | not null          |
+|    crypto     | string        | not null          |
+| planet_leader | string        | not null          |
+|  top_export   | string        | not null          |
 
 ## Assets
 
@@ -26,7 +29,10 @@
 |       id      | int           | PK, not null      |
 |     userId    | int           | not null          |
 | planetId      | int           | not null          |
-| numberShares  | int           | not null          |
+|    shares     | int           | not null          |
+|  planetName   | string        | not null          |
+|   ticker      | string        | not null          |
+|    crypto     | string        | not null          |
 * ```userId``` references ```users``` table
 * ```planetId``` references ```planets``` table
 
@@ -36,8 +42,9 @@
 |:-------------:|:-------------:|:-----------------:|
 |       id      | int           | PK, not null      |
 |     userId    | int           | not null          |
-| planetId      | int           | not null          |
-| numberShares  | int           | not null          |
-| pricePaid     | decimal       | not null          |
+|   planetId    | int           | not null          |
+|    shares     | int           | not null          |
+|  price_paid   | numeric       | not null          |
+|   orderType   | string        | not null          |
 * ```userId``` references ```users``` table
 * ```planetId``` references ```planets``` table
